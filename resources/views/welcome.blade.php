@@ -413,7 +413,7 @@
         </a>
 
         <a href="https://www.facebook.com/search/top?q=Gus%20Pimtong" target="_blank" rel="noopener noreferrer" class="contact-btn btn-fb">
-          <span>📘</span> FB: Gus Pimtong
+          <span>📘</span> FB: Gus Pimthong
         </a>
 
         <button type="button" class="contact-btn btn-line" onclick="copyText('0863400884', 'คัดลอกเบอร์ Line (0863400884) เรียบร้อยแล้ว!')">
