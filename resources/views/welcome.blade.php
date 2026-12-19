@@ -21,7 +21,7 @@
             margin: 0;
             min-height: 100vh;
             padding: 24px 16px;
-            background-color: #f4f6f9;
+            background: linear-gradient(135deg, #e0e7ff, #f8fafc);
             color: #1e293b;
             /* จัดการ์ดฟอร์มให้อยู่กึ่งกลางหน้าจอ */
             display: flex;
@@ -35,16 +35,19 @@
             background: #ffffff;
             padding: 28px 32px;
             border-radius: 16px;
-            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+            box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
             border: 1px solid #e2e8f0;
+            border-top: 5px solid #2563eb;
         }
 
         h1 {
             margin: 0 0 24px 0;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e2e8f0;
             font-size: 26px;
             font-weight: 700;
             text-align: center;
-            color: #d97706;
+            color: #1d4ed8;
         }
 
         .form-row {
@@ -82,6 +85,13 @@
             transition: border-color 0.2s, box-shadow 0.2s;
         }
 
+        .field-col input[type="text"]:hover,
+        .field-col input[type="date"]:hover,
+        .field-col select:hover,
+        .field-col textarea:hover {
+            border-color: #94a3b8;
+        }
+
         .field-col input[type="text"]:focus,
         .field-col input[type="date"]:focus,
         .field-col select:focus,
@@ -100,7 +110,25 @@
             font-family: inherit;
             font-size: 13px;
             color: #475569;
-            padding-top: 6px;
+            padding-top: 4px;
+        }
+
+        .field-col input[type="file"]::file-selector-button {
+            padding: 6px 12px;
+            margin-right: 10px;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .field-col input[type="file"]::file-selector-button:hover {
+            background-color: #dbeafe;
         }
 
         .field-col label {
@@ -173,10 +201,12 @@
             background-color: #2563eb;
             color: #ffffff;
             border: none;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
         }
 
         .btn-row button[type="submit"]:hover {
             background-color: #1d4ed8;
+            transform: translateY(-1px);
         }
 
         @media (max-width: 520px) {
